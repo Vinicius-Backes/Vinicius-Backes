@@ -1,8 +1,5 @@
 # 👋 Olá! Eu sou Vinícius Gonçalves
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&color=blue&style=flat-square&label=Visualizações+do+perfil" alt="Profile views"/>
-</p>
 
 🎓 Estudante de **Tecnologia em Análise e Desenvolvimento de Sistemas** na **Universidade Federal do Paraná (UFPR)**.
 
@@ -26,7 +23,7 @@
 ### Linguagens de programação
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,go,js,ts,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,python,go,js,ts,c" />
 </p>
 
 ### Frameworks e desenvolvimento
@@ -44,7 +41,7 @@
 ### Dados, IA e ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea,postman,linux,ubuntu" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux,ubuntu" />
 </p>
 
 ---
@@ -102,16 +99,7 @@ Aplicação web para gerenciamento de solicitações de manutenção, usuários 
 
 ---
 
-## 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=8&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
-</p>
 
 ---
 
